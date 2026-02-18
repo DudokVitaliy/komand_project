@@ -1,0 +1,10 @@
+.toggle {
+  position: fixed;
+  bottom: 20px;
+  left: 20px;
+  padding: 10px 15px;
+  background-color: orange;
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+}
